@@ -1,3 +1,3 @@
 # AmazonUIClone
 UI clone of Amazon
-Author - Test
+Author - T
